@@ -19,6 +19,7 @@
     "googleapis": "^144.0.0",
     "lucide-react": "^0.475.0",
     "next": "16.5.0",
+    "openai": "^7.71.0",
     "react": "^19.0.4",
     "react-day-picker": "^8.10.1",
     "react-dom": "^19.0.4",
