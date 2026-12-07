@@ -19,6 +19,15 @@ TLDRMail is built using:
 - **Clerk** 🔐 – Authentication & user management  
 - **Google API** 🌍 – For Gmail & Google Calendar integration  
 
+## 🧩 Agent Skill
+TLDRMail is also an [agent skill](https://skills.sh) for Claude Code, Cursor, Codex and other coding agents. It summarizes emails, pulls out events and deadlines, and can write events to an `.ics` calendar file:
+
+```bash
+npx skills add Riddhimaan-Senapati/tldrmail
+```
+
+The skill lives in [`skills/tldrmail`](skills/tldrmail/SKILL.md).
+
 ## ⚡ Challenges We Overcame  
 - 🔗 **Gmail & Calendar API Integration:** Clerk authentication complicated Google API access, requiring extensive debugging and documentation review.  
 - 🔍 **API Validation Errors:** Ensuring accurate outputs required refining our approach.  
